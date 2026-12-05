@@ -1,6 +1,6 @@
 // Guarda la app para que abra al instante y sin conexión. Los datos siempre vienen del inventario.
-const VERSION = 'acervo-supa-v1';   // versión de PRUEBA con Supabase: sus cachés van aparte de la app principal
-const ARCHIVOS = ['./', './index.html', './app.css', './app.js', './config.js', './manifest.webmanifest',
+const VERSION = 'acervo-supa-v2';   // versión de PRUEBA con Supabase: sus cachés van aparte de la app principal
+const ARCHIVOS = ['./', './index.html', './app.css', './app.js', './ia.js', './config.js', './manifest.webmanifest',
                   './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon-32.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(ARCHIVOS)).then(() => self.skipWaiting()));
